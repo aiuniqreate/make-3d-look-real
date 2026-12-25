@@ -56,7 +56,7 @@ Claude takes a "before" picture, works through the steps, and gives you the befo
 
 - It is made for **three.js in the browser**. The ten words help in other 3D tools, but the code does not carry over.
 - Steps 1 and 2 (shapes and materials) depend on your object, so Claude does those by hand. Better models give better results.
-- Tested with three.js 0.186 in Chrome on a Mac: the example runs at about 60 fps. Older phones will be slower.
+- Tested with three.js 0.186 in Chrome on an M1 Mac. With all ten steps on, the example runs at about 50 fps in a 1280 × 720 window and 22 to 30 fps in a large Retina window. For more speed, lower the pixel ratio first. Phones were not tested.
 - It is an independent skill, not made or endorsed by Anthropic.
 
 ## Licence
