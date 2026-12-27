@@ -67,4 +67,8 @@ Claude takes a "before" picture, works through the steps, and gives you the befo
 
 See the ten words on a full city: [Neon Bike Ride](https://github.com/aiuniqreate/neon-bike-ride). More free kits: [@aiuniqreate on Instagram](https://instagram.com/aiuniqreate).
 
-Need a playable 3D demo or a custom Claude skill for your team? [Start a project](https://aiuniqreate.apps.grok.bot/#brief).
+⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
+
+More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally)
+
+Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)
