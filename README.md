@@ -59,6 +59,16 @@ Claude takes a "before" picture, works through the steps, and gives you the befo
 - Tested with three.js 0.186 in Chrome on an M1 Mac. With all ten steps on, the example runs at about 50 fps in a 1280 × 720 window and 22 to 30 fps in a large Retina window. For more speed, lower the pixel ratio first. Phones were not tested.
 - It is an independent skill, not made or endorsed by Anthropic.
 
+## Used it? Give credit
+
+Post what you made and tag [@aiuniqreate](https://instagram.com/aiuniqreate). I love seeing them. Please add this line to your post or project:
+
+```
+Made with make-3d-look-real by AIUNIQreate: https://github.com/aiuniqreate/make-3d-look-real
+```
+
+If you copy the code or models, the licence says you must keep the AIUNIQreate copyright notice. The AIUNIQreate name and logo are not free to use as your own.
+
 ## Licence
 
 [MIT](LICENSE). Use it in personal or paid projects and keep the licence notice.
@@ -69,6 +79,6 @@ See the ten words on a full city: [Neon Bike Ride](https://github.com/aiuniqreat
 
 ⭐ **Star this repo** to keep it, and [**follow @aiuniqreate**](https://github.com/aiuniqreate) to get the next one.
 
-More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally)
+More free worlds: [Snow Rally](https://github.com/aiuniqreate/snow-rally) · [Volcano Rally](https://github.com/aiuniqreate/volcano-rally) · [One Cat, Ten Styles](https://github.com/aiuniqreate/one-cat-ten-styles)
 
 Want something like this for your product? [**Start your project**](https://aiuniqreate.github.io/#brief)

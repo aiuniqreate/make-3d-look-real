@@ -1,6 +1,6 @@
 ---
 name: make-3d-look-real
-description: Upgrade a plain three.js or WebGL scene to a realistic, cinematic look in ten checked steps - models, PBR textures, emissive maps, image-based lighting, soft shadows, planar reflection, roughness, fog, particles, bloom + ACES. Use when the user says a 3D scene, browser game or product view looks flat, plastic, cheap, like a toy, or asks to "make it realistic", "make it cinematic" or "improve the graphics". Not for 2D pages, or for exporting models to print.
+description: Upgrade a plain three.js or WebGL scene to a realistic, cinematic look in ten checked steps - models, PBR textures, emissive maps, image-based lighting, soft shadows, planar reflection, roughness, fog, particles, bloom + ACES. Keeps the user's own scene and runs live. Use when the user says a 3D scene, browser game or product view looks flat, plastic, cheap, like a toy, or asks to "make it realistic", "make it cinematic" or "improve the graphics". This is the general choice for any subject. Not for placing a vehicle in a ready-made volcano, canyon or snow world, for 2D pages, or for exporting models to print.
 license: MIT
 ---
 
